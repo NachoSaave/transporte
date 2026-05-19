@@ -11,6 +11,4 @@ import com.example.transporte.Model.Transporte;
 public interface TransporteRepository extends JpaRepository<Transporte, Long>{
 
     List<Transporte> findByEmpresa(String empresa);
-
-    List<Transporte> findByOrigen(String origen);
 }

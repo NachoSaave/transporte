@@ -44,8 +44,4 @@ public class TransporteService {
         return repo.findByEmpresa(empresa);
     }
 
-    //listar por origen
-    public List<Transporte> listarPorOrigen(String origen){
-        return repo.findByOrigen(origen);
-    }
 }

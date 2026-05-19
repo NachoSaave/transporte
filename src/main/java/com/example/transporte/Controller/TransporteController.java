@@ -28,12 +28,12 @@ public class TransporteController {
     }
 
     @GetMapping("/{id}")
-    public Transporte buscarId(Long id){
+    public Transporte buscarId(@PathVariable Long id){
         return serv.buscarId(id);
     }
 
     @PostMapping
-    public Transporte guardar(Transporte trans){
+    public Transporte guardar(@RequestBody Transporte trans){
         return serv.guardarTran(trans);
     }
 
@@ -50,10 +50,5 @@ public class TransporteController {
     @GetMapping("/empresa/{empresa}")
     public List<Transporte> listarPorEmpresa(@PathVariable String empresa){
         return serv.listarPorEmpresa(empresa);
-    }
-
-    @GetMapping("/origen/{origen}")
-    public List<Transporte> listarPorOrigen(@PathVariable String origen){
-        return serv.listarPorOrigen(origen);
     }
 }

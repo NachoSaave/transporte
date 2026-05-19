@@ -22,7 +22,5 @@ public class Transporte {
     private String nombreConductor;
     private String empresa;
     private String tipoTransporte;
-    private String origen;
-    private int tiempoEstimado;
     
 }
